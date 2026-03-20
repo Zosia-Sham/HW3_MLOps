@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pytest
+ruff
+black
+prometheus-fastapi-instrumentator
+locust
+websockets
